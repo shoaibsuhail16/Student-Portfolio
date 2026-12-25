@@ -1,2 +1,4 @@
 Name: Muhammad Shoaib Suhail
 University: SSUET
+Department: Computer Science and IT
+Semester: 1st
